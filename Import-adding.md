@@ -30,4 +30,12 @@ A new record will appear - start by filling the thunk.
 
 ![](img/add_import/step7-b.png)
 
-**Step 8** : If you want to import by name, you must fill the thunk by valid RVA. Then, fill the function name
+**Step 8** : If you want to import by name, you must fill the thunk by valid RVA. 
+
+![](img/add_import/step8-a.png)
+
+![](img/add_import/step8-b.png)
+
+Then, fill the function name
+
+![](img/add_import/step8-c.png)
