@@ -1,14 +1,14 @@
 **Step 1** : Make a space by adding new section:
 
-![](../img/add_import/step1.png)
+![](img/add_import/step1.png)
 
 **Step 2** : Copy the RVA of new section:
 
-![](../img/add_import/step2.png)
+![](img/add_import/step2.png)
 
 **Step 3** : Move the table into new section:
 
-![](../img/add_import/step3.png)
+![](img/add_import/step3.png)
 
 **Step 4** : Click 'Add new library' to add a new record:
 
