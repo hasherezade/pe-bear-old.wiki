@@ -1,3 +1,5 @@
+PE-bear allows for manual adding of new imports into the import table. To do so, you can follow this small tutorial.
+
 **Step 1** : Make a space by adding new section:
 
 ![](img/add_import/step1.png)
