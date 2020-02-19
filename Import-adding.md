@@ -16,8 +16,14 @@
 
 **Step 5** : Fill the new record by valid RVAs pointing on empty space At least NameRVA and FirstThunk must be filled:
 
+![](img/add_import/step5.png)
+
 **Step 6** : Type a library name
 
+![](img/add_import/step6.png)
+
 **Step 7** : When you filled FirstThunk you can add new function. Select the library and click 'Add function to library'. New record will appear, start by filling the thunk.
+
+![](img/add_import/step7.png)
 
 **Step 8** : If you want to import by name, you must fill the thunk by valid RVA. Then, fill the function name
