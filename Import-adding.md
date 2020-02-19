@@ -22,8 +22,12 @@
 
 ![](img/add_import/step6.png)
 
-**Step 7** : When you filled FirstThunk you can add new function. Select the library and click 'Add a function to the library'. New record will appear, start by filling the thunk.
+**Step 7** : When you filled FirstThunk you can add new function. Select the library and click 'Add a function to the library'. 
 
 ![](img/add_import/step7-a.png)
+
+A new record will appear - start by filling the thunk.
+
+![](img/add_import/step7-b.png)
 
 **Step 8** : If you want to import by name, you must fill the thunk by valid RVA. Then, fill the function name
